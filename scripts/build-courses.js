@@ -35,6 +35,7 @@ function loadOrderedCourses() {
     kansai[12],
     kansai[13],
     kansai[14],
+    kansai[15],
   ];
 }
 
